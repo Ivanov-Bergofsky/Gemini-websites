@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOLTAGE | Contact</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scanlines"></div>
+    <div class="noise-overlay"></div>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <nav>
+        <a href="index.html" class="logo interactable">VOLTAGE</a>
+        <div class="nav-links">
+            <a href="services.html" class="interactable">Services</a>
+            <a href="protocol.html" class="interactable">Protocol</a>
+            <a href="contact.html" class="active interactable">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1 class="page-title scramble-text">ESTABLISH_UPLINK</h1>
+        
+        <form>
+            <div class="input-group">
+                <label for="name">USER_ID (NAME)</label>
+                <input type="text" id="name" class="interactable" placeholder="ENTER IDENTIFIER" autocomplete="off">
+            </div>
+
+            <div class="input-group">
+                <label for="email">COMM_CHANNEL (EMAIL)</label>
+                <input type="email" id="email" class="interactable" placeholder="ENTER FREQUENCY" autocomplete="off">
+            </div>
+
+            <div class="input-group">
+                <label for="message">DATA_PACKET (MESSAGE)</label>
+                <textarea id="message" rows="5" class="interactable" placeholder="TRANSMIT DATA..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit interactable">[ SEND_TRANSMISSION ]</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>SYSTEM STATUS: OPTIMAL // VOLTAGE INC.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
